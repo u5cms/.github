@@ -2,11 +2,25 @@
 
 A multilingual content management system for websites, reusable content, media, protected areas and forms.
 
+## Which version of u5CMS are you using?
+
+| Feature | u5CMS Classic | u5CMS NG |
+| --- | --- | --- |
+| Status | Stable | Alpha |
+| Version | 12.x | 1.x |
+| Backend | `/u5admin/` | `/u5/` with live preview or `/u5admin/` |
+| Syntax | Classic u5CMS syntax | Markdown-based NG syntax |
+| Guide | **[Classic handbook](https://github.com/u5cms/u5cms/blob/main/docs/README.md)** | **[NG handbook](https://github.com/u5cms/u5cmsng/blob/main/docs/README.md)** |
+
+[Moving from Classic to NG?](https://github.com/u5cms/u5cmsng/blob/main/docs/ng/upgrade.md) Try the upgrade on a copy of your site first.
+
 ## Documentation & tutorials
 
-### [Open the u5CMS handbook →](https://github.com/u5cms/u5cms/blob/main/docs/README.md)
+<a id="open-the-u5cms-handbook-"></a>
 
-Practical guides, configuration examples and step-by-step exercises in British English. Choose a task to get started:
+### [Open the u5CMS Classic handbook →](https://github.com/u5cms/u5cms/blob/main/docs/README.md)
+
+Choose a task below for u5CMS Classic. For u5CMS NG, see the [NG handbook](https://github.com/u5cms/u5cmsng/blob/main/docs/README.md).
 
 | I want to… | Start here |
 | --- | --- |
@@ -17,8 +31,8 @@ Practical guides, configuration examples and step-by-step exercises in British E
 | Build a form that configures other forms | [DynaForm: room-handover tutorial](https://github.com/u5cms/u5cms/blob/main/docs/dynaform.md) |
 | Update or restore an existing installation | [Updates, backups and recovery](https://github.com/u5cms/u5cms/blob/main/docs/updates-backups.md) |
 
-The [complete handbook](https://github.com/u5cms/u5cms/blob/main/docs/README.md) also covers editing, images and documents, navigation, permissions, authentication, email, search and server monitoring.
+The [complete Classic handbook](https://github.com/u5cms/u5cms/blob/main/docs/README.md) also covers editing, images and documents, navigation, permissions, authentication, email, search and server monitoring.
 
 ## Code, downloads & further reference
 
-[Source code](https://github.com/u5cms/u5cms) · [Releases & downloads](https://github.com/u5cms/u5cms/releases) · [Stable and development branches](https://github.com/u5cms/u5cms/blob/main/BRANCHES.md) · [u5CMS website & original manuals](https://yuba.ch/u5cms/)
+[Classic source code](https://github.com/u5cms/u5cms) · [Classic releases & downloads](https://github.com/u5cms/u5cms/releases) · [Classic branches](https://github.com/u5cms/u5cms/blob/main/BRANCHES.md) · [NG source code](https://github.com/u5cms/u5cmsng) · [u5CMS website & original manuals](https://yuba.ch/u5cms/)
