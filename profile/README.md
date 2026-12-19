@@ -8,15 +8,15 @@
 
 <table>
   <tr>
-    <td align="center" width="50%">
-      <h3><a href="https://github.com/u5cms/u5cms/blob/main/docs/README.md">u5CMS Classic →</a></h3>
+    <td align="center" width="320">
+      <h3><a href="https://github.com/u5cms/u5cms/blob/main/docs/README.md">u5CMS Classic</a></h3>
       <strong>12.x · Stable</strong><br>
-      Classic editor <code>/u5admin/</code>
+      Classic editor<br><code>/u5admin/</code>
     </td>
-    <td align="center" width="50%">
-      <h3><a href="https://github.com/u5cms/u5cmsng/blob/main/docs/README.md">u5CMS NG →</a></h3>
+    <td align="center" width="320">
+      <h3><a href="https://github.com/u5cms/u5cmsng/blob/main/docs/README.md">u5CMS NG</a></h3>
       <strong>1.x · Alpha</strong><br>
-      Live preview <code>/u5/</code>
+      Live preview<br><code>/u5/</code>
     </td>
   </tr>
 </table>
