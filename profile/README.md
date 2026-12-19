@@ -1,26 +1,38 @@
-# u5CMS
+<a id="u5cms"></a>
+<a id="which-version-of-u5cms-are-you-using"></a>
+<a id="documentation--tutorials"></a>
+<a id="open-the-u5cms-handbook-"></a>
+<a id="open-the-u5cms-classic-handbook-"></a>
 
-A multilingual content management system for websites, reusable content, media, protected areas and forms.
+# Choose your u5CMS handbook
 
-## Which version of u5CMS are you using?
-
-| Feature | u5CMS Classic | u5CMS NG |
-| --- | --- | --- |
-| Status | Stable | Alpha |
-| Version | 12.x | 1.x |
-| Backend | `/u5admin/` | `/u5/` with live preview or `/u5admin/` |
-| Syntax | Classic u5CMS syntax | Markdown-based NG syntax |
-| Guide | **[Classic handbook](https://github.com/u5cms/u5cms/blob/main/docs/README.md)** | **[NG handbook](https://github.com/u5cms/u5cmsng/blob/main/docs/README.md)** |
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <h3><a href="https://github.com/u5cms/u5cms/blob/main/docs/README.md">u5CMS Classic →</a></h3>
+      <strong>12.x · Stable</strong><br>
+      Classic editor <code>/u5admin/</code>
+    </td>
+    <td align="center" width="50%">
+      <h3><a href="https://github.com/u5cms/u5cmsng/blob/main/docs/README.md">u5CMS NG →</a></h3>
+      <strong>1.x · Alpha</strong><br>
+      Live preview <code>/u5/</code>
+    </td>
+  </tr>
+</table>
 
 [Moving from Classic to NG?](https://github.com/u5cms/u5cmsng/blob/main/docs/ng/upgrade.md) Try the upgrade on a copy of your site first.
 
-## Documentation & tutorials
+<a id="code-downloads--further-reference"></a>
 
-<a id="open-the-u5cms-handbook-"></a>
+<details>
+<summary>Source code, downloads and Classic tutorials</summary>
 
-### [Open the u5CMS Classic handbook →](https://github.com/u5cms/u5cms/blob/main/docs/README.md)
+**u5CMS Classic** · [Repository](https://github.com/u5cms/u5cms) · [Downloads](https://github.com/u5cms/u5cms/releases) · [Branches](https://github.com/u5cms/u5cms/blob/main/BRANCHES.md)
 
-Choose a task below for u5CMS Classic. For u5CMS NG, see the [NG handbook](https://github.com/u5cms/u5cmsng/blob/main/docs/README.md).
+**u5CMS NG** · [Repository](https://github.com/u5cms/u5cmsng)
+
+**Classic tutorials**
 
 | I want to… | Start here |
 | --- | --- |
@@ -31,8 +43,6 @@ Choose a task below for u5CMS Classic. For u5CMS NG, see the [NG handbook](https
 | Build a form that configures other forms | [DynaForm: room-handover tutorial](https://github.com/u5cms/u5cms/blob/main/docs/dynaform.md) |
 | Update or restore an existing installation | [Updates, backups and recovery](https://github.com/u5cms/u5cms/blob/main/docs/updates-backups.md) |
 
-The [complete Classic handbook](https://github.com/u5cms/u5cms/blob/main/docs/README.md) also covers editing, images and documents, navigation, permissions, authentication, email, search and server monitoring.
+[u5CMS website and original manuals](https://yuba.ch/u5cms/)
 
-## Code, downloads & further reference
-
-[Classic source code](https://github.com/u5cms/u5cms) · [Classic releases & downloads](https://github.com/u5cms/u5cms/releases) · [Classic branches](https://github.com/u5cms/u5cms/blob/main/BRANCHES.md) · [NG source code](https://github.com/u5cms/u5cmsng) · [u5CMS website & original manuals](https://yuba.ch/u5cms/)
+</details>
